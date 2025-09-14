@@ -1,0 +1,33 @@
+<!-- index.html (INTERFAZ DE LOGIN) -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Login</title>
+</head>
+<body>
+    <div class="main-container centered-flex">
+        <div class="form-container">
+            <div class="icon fa fa-user"></div>
+            <form class="centered-flex" method="POST" action="login.php">
+                <div class="title">LOGIN</div>
+                <div class="msg"></div>
+                <div class="field">
+                    <input type="text" placeholder="Username" name="uname" required>
+                    <span class="fa fa-user"></span>
+                </div>
+                <div class="field">
+                    <input type="password" placeholder="Password" name="pass" required>
+                    <span class="fa fa-lock"></span>
+                </div>
+                <div class="btn-container">
+                    <input type="submit" id="login-btn" value="Login">
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
